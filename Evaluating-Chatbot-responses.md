@@ -21,7 +21,7 @@
 
 ## Experimental Flow
 
-Please see the backend/LANGCHAIN.md in the repo for setting up and running experiments with LangSmith.
+Please see the [EVALUATION.md](https://github.com/codeforpdx/tenantfirstaid/blob/main/backend/scripts/EVALUATION.md) in the repo for setting up and running experiments with LangSmith.
 
 ## Understanding and Navigating Experimental Results in LangSmith
 
