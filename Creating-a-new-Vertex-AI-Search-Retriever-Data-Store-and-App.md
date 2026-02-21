@@ -4,7 +4,7 @@ To create a new data store for Tenant First Aid, we'll need to create a new data
 erDiagram
     DATA-STORE }|--|{ CLOUD-STORAGE : indexes
     DATA-STORE }|--|{ GOOGLE-AI-APPLICATION-APP : connects
-    LANGCHAIN-RAG-TOOL }|..|| DATA-STORE : uses
+    VERTEX-AI-SEARCH-RETRIEVER }|..|| DATA-STORE : uses
     CLOUD-STORAGE ||--|{ TXT-DOCUMENTS : contains
     CLOUD-STORAGE ||--|{ PDF-DOCUMENTS : contains
     CLOUD-STORAGE ||--|{ JSONL-METADATA : contains
