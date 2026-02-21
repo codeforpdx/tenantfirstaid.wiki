@@ -14,4 +14,5 @@ Now click the "Import Data" button to add the file you just uploaded, and use th
 
 <img alt="image" src="https://github.com/user-attachments/assets/27d8d617-25d0-4156-9837-d52ecc0dcd74" />
 
+To update cloud app to serve any new documents, we'll also need to update the relevant metadata.jsonl file which adds metadata to our documents.
 
