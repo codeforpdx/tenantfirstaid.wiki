@@ -1,6 +1,6 @@
 First, when logged in to [Google Cloud Console](https://console.cloud.google.com/) as a user in the `tenantfirstaid.com` organization, navigate to the Google Cloud Storage Buckets page ([found here](https://console.cloud.google.com/storage/browser?authuser=1&project=tenantfirstaid&prefix=&forceOnBucketsSortingFiltering=true&bucketType=live)). For TFA, the bucket is called "tenantfirstaid".
 
-<img width="1247" height="1008" alt="Screenshot 2026-02-20 at 4 29 58 PM" src="https://github.com/user-attachments/assets/652183a2-07f0-4c75-a098-a46d99b74e24" />
+<img alt="Screenshot 2026-02-20 at 4 29 58 PM" src="https://github.com/user-attachments/assets/652183a2-07f0-4c75-a098-a46d99b74e24" />
 
 <img alt="Screenshot 2025-09-01 193436" src="https://github.com/user-attachments/assets/b9e49836-4835-4b41-8a2f-cc03870c24ab" />
 
