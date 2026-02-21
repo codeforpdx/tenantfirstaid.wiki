@@ -28,10 +28,10 @@ Select Cloud Storage
 <img alt="image" src="https://github.com/user-attachments/assets/b02f5798-91b2-4ee9-b9aa-1f3f2ad01522" />
 
 Step 7:
-Select Documents with Metadata (RAG) for stored PDF/TXT files from Google Cloud Storage. We currently have them stored inside gs://tenantfirstaid and utilize a metadata.jsonl file to manage metadata. Select the metadata.json file within gs://tenantfirstaid (path should look like tenantfirstaid/metadata.jsonl)
+Select JSONL with document IDs under Structured Data Import. We currently have them stored inside gs://tenantfirstaid and utilize a metadata.jsonl file to manage metadata. Select the metadata.json file within gs://tenantfirstaid (path should look like tenantfirstaid/metadata.jsonl)
 
 For synchronization frequency, set to One time
-<img alt="image" src="https://github.com/user-attachments/assets/dc1a006d-fea7-4b43-97a1-f98630d39d60" />
+<img alt="image" src="https://github.com/user-attachments/assets/da32b4bf-3553-428a-bc68-ac3ed45d950e" />
 
 Step 8:
 Configure the datastore by naming the data store as city-state-law-data-{year}-edition. Note that in the Document processing options, the default document parser can be selected. If the Digital Parser/OCR Parser is selected, the Enabled advanced chunking configuration can be configured. We want Digital Parser and disable Enabled advanced chunking configuration.
