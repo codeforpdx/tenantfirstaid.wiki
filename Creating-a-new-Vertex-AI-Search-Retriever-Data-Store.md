@@ -25,4 +25,4 @@ Configure the datastore by naming the data store as city-state-law-data-{year}-e
 
 Step 5: Set pricing to general pricing and hit create.
 
-After continue, a new data store should be created.
+After continuing, a new data store should be created.
