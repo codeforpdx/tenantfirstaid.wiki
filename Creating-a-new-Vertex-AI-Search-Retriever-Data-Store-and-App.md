@@ -28,7 +28,7 @@ Select Cloud Storage
 <img alt="image" src="https://github.com/user-attachments/assets/b02f5798-91b2-4ee9-b9aa-1f3f2ad01522" />
 
 Step 7:
-Select Documents for stored PDF/TXT files from Google Cloud Storage. We currently have them stored inside gs://tenantfirstaid
+Select Documents with Metadata (RAG) for stored PDF/TXT files from Google Cloud Storage. We currently have them stored inside gs://tenantfirstaid. The specific file to target is gs://tenantfirstaid/metadata.jsonl which contains the metadata for our reference documents. The JSONL file is stored in the same bucket as the reference documents.
 
 For synchronization frequency, set to One time
 <img alt="image" src="https://github.com/user-attachments/assets/dc1a006d-fea7-4b43-97a1-f98630d39d60" />
