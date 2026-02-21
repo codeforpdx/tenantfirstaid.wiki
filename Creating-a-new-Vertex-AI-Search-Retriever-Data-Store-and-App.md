@@ -1,5 +1,15 @@
 To create a new data store for Tenant First Aid, we'll need to create a new data store on Google Cloud and a new app to connect it to.
 
+```mermaid
+erDiagram
+    DATA-STORE }|--|{ CLOUD-STORAGE : indexes
+    DATA-STORE }|--|{ APP : connects
+    LANGCHAIN-RAG-TOOL }|..|| DATA-STORE : uses
+    CLOUD-STORAGE ||--|{ TXT-DOCUMENTS : contains
+    CLOUD-STORAGE ||--|{ PDF-DOCUMENTS : contains
+    CLOUD-STORAGE ||--|{ JSONL-METADATA : contains
+```
+
 # (Step 0) Google Cloud Console
 Go to Tenant First Aid's [Google Cloud Console](https://console.cloud.google.com/welcome?project=tenantfirstaid): (requires Google Cloud access, see maintainers)
 
