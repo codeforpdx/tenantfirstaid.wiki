@@ -14,4 +14,10 @@ Now click the "Import Data" button to add the file you just uploaded, and use th
 
 <img alt="image" src="https://github.com/user-attachments/assets/27d8d617-25d0-4156-9837-d52ecc0dcd74" />
 
-Information on Unstructured data for data import from Cloud Storage: https://docs.cloud.google.com/generative-ai-app-builder/docs/prepare-data#unstructured-with-metadata-gcs
+The current system relies on a structured JSONL file, metadata.jsonl, to add metadata such as "city" and "state" to our documents (see example below). It follows the format documented in: https://docs.cloud.google.com/generative-ai-app-builder/docs/prepare-data#unstructured-with-metadata-gcs
+
+```JSONL
+{"id":"ORS090","structData":{"city":"null","state":"or"},"content":{"mimeType":"text/plain","uri":"gs://<source_bucket>/ORS090.txt"}}
+{"id":"ORS105","structData":{"city":"null","state":"or"},"content":{"mimeType":"text/plain","uri":"gs://<source_bucket>/ORS105.txt"}}
+{"id":"PCC30_01","structData":{"city":"portland","state":"or"},"content":{"mimeType":"text/plain","uri":"gs://<source_bucket>/PCC30.01.txt"}}
+```
