@@ -39,12 +39,12 @@ Configure the datastore by naming the data store as city-state-law-data-{year}-e
 
 Step 9: Set pricing to general pricing for the Data Store and hit create.
 
-After continuing, a new data store should be created, where we can now select for the Google Cloud app.
+After continuing, a new data store should be created, where we can now select pricing for the Google Cloud app.
 
 Step 10:
-If newly created from this process, the new data store should be auto selected. Otherwise, select the data store meant for the app.
-<img width="1783" height="525" alt="image" src="https://github.com/user-attachments/assets/dbec2803-096c-4f21-b8b1-ef3469ebbbf7" />
+If newly created from this process, the new data store should be auto-selected. Otherwise, select the data store meant for the app.
+<img alt="image" src="https://github.com/user-attachments/assets/dbec2803-096c-4f21-b8b1-ef3469ebbbf7" />
 
 Step 11: Continue and select general pricing for the app and hit create.
 
-After this a new app will be created with the data store. It would take some time (5-15 min) for the file from Google Cloud to load into your new application.
+After this, a new app will be created with the data store. It would take some time (5-15 min) for the file from Google Cloud to load into your new application.
