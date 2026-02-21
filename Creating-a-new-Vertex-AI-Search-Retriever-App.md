@@ -30,5 +30,12 @@ Configure the datastore by naming the data store as city-state-law-data-{year}-e
 <img alt="image" src="https://github.com/user-attachments/assets/54a669c7-8f0e-4eb1-ba03-567a8385ad34" />
 
 Step 8:
+Select newly created data store as the data store for the application.
+<img alt="image" src="https://github.com/user-attachments/assets/5ddd115b-1def-490f-9e9e-5a33269fe858" />
+
+
+Step 9:
 Configure app to general pricing
 <img alt="image" src="https://github.com/user-attachments/assets/974b0f93-9e50-4048-8d6f-654b5b4d2b55" />
+
+After pricing is selected, your app will be created!
