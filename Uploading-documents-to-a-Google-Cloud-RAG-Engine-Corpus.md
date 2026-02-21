@@ -16,3 +16,11 @@ Now click the "Import Data" button to add the file you just uploaded, and use th
 
 To update cloud app to serve any new documents, we'll also need to update the relevant metadata.jsonl file which adds metadata to our documents.
 
+The JSONL file should have the following example structure referencing 2 files in the bucket:
+
+```JSONL
+{"id": "ors090", "content": {"mimeType": "text/plain", "uri": "gs://<bucket_name>/ORS090.txt"}, "structData": {"city": "null", "state": "or"}}
+{"id": "pcc3001", "content": {"mimeType": "text/plain", "uri": "gs://<bucket_name>/PCC30.01.txt"}, "structData": {"city": "portland", "state": "or"}}
+```
+
+For every new document uploaded, add another line to JSONL. The "mineType" should follow the specific file type like "text/plain" for TXT files. "structData" serves as metadata for the Data Store
