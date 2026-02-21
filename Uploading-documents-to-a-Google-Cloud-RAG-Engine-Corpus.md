@@ -2,8 +2,6 @@ First, when logged in to [Google Cloud Console](https://console.cloud.google.com
 
 <img alt="Screenshot 2026-02-20 at 4 29 58 PM" src="https://github.com/user-attachments/assets/652183a2-07f0-4c75-a098-a46d99b74e24" />
 
-<img alt="Screenshot 2025-09-01 193436" src="https://github.com/user-attachments/assets/b9e49836-4835-4b41-8a2f-cc03870c24ab" />
-
 Find the bucket you want to upload to and click to access it. Then, click the "Upload" dropdown and select "Upload Files" to upload new documents.
 
 <img alt="Screenshot 2025-09-01 193458" src="https://github.com/user-attachments/assets/a00e9432-98f8-4335-be8d-89f813a0e270" />
