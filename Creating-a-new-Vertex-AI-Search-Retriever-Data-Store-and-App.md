@@ -34,7 +34,7 @@ For synchronization frequency, set to One time
 <img alt="image" src="https://github.com/user-attachments/assets/dc1a006d-fea7-4b43-97a1-f98630d39d60" />
 
 Step 8:
-Configure the datastore by naming the data store as city-state-law-data-{year}-edition. Note that in the Document processing options, the default document parser can be selected. If the Digital Parser/OCR Parser is selected, the Enabled advanced chunking configuration can be configured. We want Digital Parser and disabled Enabled advanced chunking configuration.
+Configure the datastore by naming the data store as city-state-law-data-{year}-edition. Note that in the Document processing options, the default document parser can be selected. If the Digital Parser/OCR Parser is selected, the Enabled advanced chunking configuration can be configured. We want Digital Parser and disable Enabled advanced chunking configuration.
 <img alt="image" src="https://github.com/user-attachments/assets/812265dc-25df-4a81-bbbc-aa6ac4b99e61" />
 
 Step 9: Set pricing to general pricing for the Data Store and hit create.
