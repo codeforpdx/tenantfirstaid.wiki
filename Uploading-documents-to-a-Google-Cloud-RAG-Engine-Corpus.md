@@ -13,3 +13,5 @@ Now navigate to the RAG Engine page, [found here](https://console.cloud.google.c
 Now click the "Import Data" button to add the file you just uploaded, and use the "Import from Google Cloud Storage" option. That's it!"
 
 <img alt="image" src="https://github.com/user-attachments/assets/27d8d617-25d0-4156-9837-d52ecc0dcd74" />
+
+Information on Unstructured data for data import from Cloud Storage: https://docs.cloud.google.com/generative-ai-app-builder/docs/prepare-data#unstructured-with-metadata-gcs
