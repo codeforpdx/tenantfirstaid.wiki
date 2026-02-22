@@ -77,4 +77,4 @@ If newly created from this process, the new data store should be auto-selected. 
 ## (Step 3e) App pricing
 Continue and select general pricing for the app and hit create.
 
-After this, a new app will be created with the data store. It would take some time (5-15 min) for the file from Google Cloud to load into your new application.
+After this, a new app will be created with the data store. It would take some time (5-15 min) for the files from Google Cloud to load into your new application. If the total size of the files is large, it may take a bit longer than the current estimate, which is based on the existing 8 reference documents.
