@@ -61,7 +61,7 @@ Select Cloud Storage
 | --- | --- | --- | --- |
 | Your data store name | `city-state-law-data-{year}-edition` | no | replace {year} with the appropriate value |
 | Document processing options/Document Parser | Digital Parser | yes | |
-| Document processing options/Enable advanced chunking configuration | unchecked | no | As shown in document chunking, this option is not changeable if disabled, you'll have to recreate the data store |
+| Document processing options/Enable advanced chunking configuration | unchecked | no | As shown in Document chunking, this option is not changeable if disabled, you'll have to recreate the data store if you wish to enable Document chunking|
 
 <img alt="image" src="https://github.com/user-attachments/assets/812265dc-25df-4a81-bbbc-aa6ac4b99e61" />
 
