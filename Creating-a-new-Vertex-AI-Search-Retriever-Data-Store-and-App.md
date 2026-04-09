@@ -25,7 +25,7 @@ Navigate to Apps from AI Applications and click create app.
 <img alt="image" src="https://github.com/user-attachments/assets/8b95c5a0-4459-486b-9851-5dbb1e3392f1" />
 
 ## (Step 3a) Select App Type 
-Select Type as Custom search (general).
+Select Type as Custom search (general) for file-based RAG, Site search with AI mode for web-based RAG (i.e. website indexing) 
 <img alt="image" src="https://github.com/user-attachments/assets/e4d8d7c4-a5bc-43b8-91cc-4b4b97201340" />
 
 ## (Step 3b) Configure App 
@@ -33,8 +33,8 @@ Select Type as Custom search (general).
 | --- | --- | --- | --- |
 | Enterprise edition features | enable | yes | |
 | Generative Responses | enable | yes | |
-| Name | `city-state-law-search-{year}-edition` | no | replace {year} with the appropriate value |
-| Company Name | `codePDX` | no | |
+| Name | `city-state-law-search-{year}-edition` or `name-of-asset-{year}` | no | replace {year} with the appropriate value |
+| Company Name | `CodePDX` | no | |
 | Location | `global` | no | `global` == Multi-region |
 
 <img alt="image" src="https://github.com/user-attachments/assets/6d2b8f07-6a69-433d-b13a-fb760fd62b44" />
