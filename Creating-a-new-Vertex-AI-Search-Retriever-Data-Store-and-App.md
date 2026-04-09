@@ -45,10 +45,13 @@ For a new store click create new store (otherwise select the store you've create
 <img alt="image" src="https://github.com/user-attachments/assets/52d1b241-36c3-46b8-ad39-714c67a12c99" />
 
 ### (Step 3ci) Select data store type
-Select Cloud Storage
+Select Cloud Storage (for file-based store) or Website Content (for web-based store)
 <img alt="image" src="https://github.com/user-attachments/assets/b02f5798-91b2-4ee9-b9aa-1f3f2ad01522" />
 
 ### (Step 3cii) Configure data store
+
+File-based:
+
 | field | value | changable later | comment |
 | --- | --- | --- | --- |
 | Unstructured Data Import (Document Search & RAG) | Documents with Metadata (RAG) | no | Metadata is stored inside `gs://tenantfirstaid`. The specific file to target is gs://tenantfirstaid/metadata.jsonl which contains the metadata for our reference documents. The JSONL file is stored in the same bucket as the reference documents. |
@@ -56,12 +59,20 @@ Select Cloud Storage
 
 <img alt="image" src="https://github.com/user-attachments/assets/dc1a006d-fea7-4b43-97a1-f98630d39d60" />
 
+Web-based:
+
+| field | value | changable later | comment |
+| --- | --- | --- | --- |
+| Specify URL patterns to index | base-url-path/* | no | |
+
+<img alt="image" src="https://github.com/user-attachments/assets/79611673-0862-4e22-870a-3d6a380db3aa" />
+
 ### (Step 3ciii) More data store configuration
 | field | value | changable later | comment |
 | --- | --- | --- | --- |
-| Your data store name | `city-state-law-data-{year}-edition` | no | replace {year} with the appropriate value |
-| Document processing options/Document Parser | Digital Parser | yes | |
-| Document processing options/Enable advanced chunking configuration | unchecked | no | As shown in Document chunking, this option is not changeable if disabled, you'll have to recreate the data store if you wish to enable Document chunking|
+| Your data store name | `city-state-law-data-{year}-edition` or `name-of-asset-{year}` | no | replace {year} with the appropriate value |
+| Document processing options/Document Parser **(file-based only)** | Digital Parser | yes | |
+| Document processing options/Enable advanced chunking configuration **(file-based only)** | unchecked | no | As shown in Document chunking, this option is not changeable if disabled, you'll have to recreate the data store if you wish to enable Document chunking|
 
 <img alt="image" src="https://github.com/user-attachments/assets/812265dc-25df-4a81-bbbc-aa6ac4b99e61" />
 
