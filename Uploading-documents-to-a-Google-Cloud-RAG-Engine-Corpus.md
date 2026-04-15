@@ -6,6 +6,14 @@ Find the bucket you want to upload to and click to access it. Then, click the "U
 
 <img alt="Screenshot 2025-09-01 193458" src="https://github.com/user-attachments/assets/a00e9432-98f8-4335-be8d-89f813a0e270" />
 
+| ⚠️ Beware of [mojibake](https://en.wikipedia.org/wiki/Mojibake) - ensure that the files are clean ASCII files |
+| --- |
+| What the encoding is: â€™ is the UTF-8 byte sequence for the Unicode right single quotation mark (', U+2019) being misread as Windows-1252/Latin-1. So hours' → hoursâ€™, landlord's → landlordâ€™s, etc. The curly apostrophes in the source document got double-encoded somewhere in the pipeline.|
+| Why it would cause RAG to fail on this rule:
+The mojibake only corrupts the apostrophes, so the key words — "fifth day", "rental period", "week-to-week" — are all plain ASCII and still present. Semantic retrieval would likely still surface this passage. However, once retrieved, the LLM receiving garbled text like landlordâ€™s intention alongside a rule about specific days could: (a) Treat the passage as low-confidence or corrupted and hedge rather than apply the rule firmly (b) Have the passage score lower in retrieval because the embedding of garbled text differs from a clean query |
+| The stronger explanation is probably that the garbled text erodes the LLM's confidence in the retrieved passage, causing it to hedge ("consult a lawyer") rather than apply the fifth-day rule definitively — which is exactly the behavior a STOPGAP in the system prompt is designed to correct. |
+
+
 Now navigate to the RAG Engine page, [found here](https://console.cloud.google.com/vertex-ai/rag/corpus?authuser=1&project=tenantfirstaid). Click the corpus you want to add to (for TFA, called "tenantfirstaid").
 
 <img alt="image" src="https://github.com/user-attachments/assets/77c677e0-d866-4083-87c2-670797b2c927" />
